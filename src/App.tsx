@@ -5,6 +5,7 @@ import { ConnectPage } from '@/pages/connect-page';
 import { ConnectQrPage } from '@/pages/connect-qr-page';
 import { NotFoundPage } from '@/pages/not-found-page';
 import { PageLayout } from '@/shared/ui/layout';
+import { AgenticCommunity } from '@/widgets/agentic-community';
 import { Companies } from '@/widgets/companies';
 import { Intro } from '@/widgets/intro';
 import { Projects } from '@/widgets/projects';
@@ -19,6 +20,7 @@ function HomePage() {
       <Projects />
       <Companies />
       <References />
+      <AgenticCommunity />
     </PageLayout>
   );
 }

@@ -14,6 +14,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
     items: [
       { name: 'JavaScript', icon: 'javascript/javascript-original.svg' },
       { name: 'TypeScript', icon: 'typescript/typescript-original.svg' },
+      { name: 'Python', icon: 'python/python-original.svg' },
     ],
   },
   {
@@ -49,7 +50,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
       { name: 'Redux Saga' },
       { name: 'Zustand' },
       { name: 'RTK Query', icon: 'redux/redux-original.svg' },
-      { name: 'React-query' },
+      { name: 'TanStack Query' },
     ],
   },
   {
@@ -59,16 +60,19 @@ export const TECH_CATEGORIES: TechCategory[] = [
       { name: 'Express', icon: 'express/express-original.svg' },
       { name: 'Fastify', icon: 'fastify/fastify-original.svg' },
       { name: 'Nest.js', icon: 'nestjs/nestjs-original.svg' },
+      { name: 'Flask' },
       { name: 'Mongoose', icon: 'mongoose/mongoose-original.svg' },
       { name: 'Prisma', icon: 'prisma/prisma-original.svg' },
     ],
   },
   {
-    title: 'Databases',
+    title: 'Databases & Data Access',
     items: [
       { name: 'PostgreSQL', icon: 'postgresql/postgresql-original.svg' },
       { name: 'MongoDB', icon: 'mongodb/mongodb-original.svg' },
       { name: 'Firebase', icon: 'firebase/firebase-plain.svg' },
+      { name: 'Redis', icon: 'redis/redis-original.svg' },
+      { name: 'SQLAlchemy' },
     ],
   },
   {
@@ -82,18 +86,42 @@ export const TECH_CATEGORIES: TechCategory[] = [
   {
     title: 'Testing & Quality',
     items: [
+      { name: 'Playwright', icon: 'playwright/playwright-original.svg' },
+      { name: 'Vitest', icon: 'vitest/vitest-original.svg' },
       { name: 'Jest', icon: 'jest/jest-plain.svg' },
-      { name: 'React-testing-library' },
+      { name: 'React Testing Library' },
+      { name: 'pytest' },
+      { name: 'Accessibility (a11y)' },
       { name: 'Prettier' },
       { name: 'ESLint', icon: 'eslint/eslint-original.svg' },
     ],
   },
   {
-    title: 'Tools & Utilities',
+    title: 'Infrastructure & Build',
     items: [
+      { name: 'AWS (S3, SQS)' },
+      { name: 'Docker', icon: 'docker/docker-original.svg' },
+      { name: 'Vite', icon: 'vitejs/vitejs-original.svg' },
+      { name: 'CI/CD' },
       { name: 'Git', icon: 'git/git-original.svg' },
       { name: 'GitHub', icon: 'github/github-original.svg' },
       { name: 'Azure', icon: 'azure/azure-original.svg' },
+    ],
+  },
+  {
+    title: 'AI & Automation',
+    items: [
+      { name: 'Claude Code' },
+      { name: 'Codex' },
+      { name: 'Cursor' },
+      { name: 'Model Context Protocol (MCP)' },
+      { name: 'Agentic AI' },
+      { name: 'Agent Skills & Hooks' },
+    ],
+  },
+  {
+    title: 'Tools & Utilities',
+    items: [
       { name: 'FCM', icon: 'firebase/firebase-plain.svg' },
       { name: 'Directus CMS' },
       { name: 'Payload CMS' },

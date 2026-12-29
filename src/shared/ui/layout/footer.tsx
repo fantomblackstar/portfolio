@@ -27,7 +27,7 @@ const socialLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900">
+    <footer className="bg-primary">
       <Container className="flex justify-between divide-slate-500 py-5 text-base text-secondary xl:text-lg">
         <p>@{new Date().getFullYear()}</p>
         <div className="flex items-center gap-2 lg:gap-4">

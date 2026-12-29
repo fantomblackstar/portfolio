@@ -1,3 +1,4 @@
+import AcademySmartLogo from '@/shared/assets/images/academy-smart-logo.svg';
 import AppexoftLogo from '@/shared/assets/images/appexoft_logo.jpeg';
 import DarlyLogo from '@/shared/assets/images/darly_solutions_logo.jpeg';
 import LumitechLogo from '@/shared/assets/images/lumitech_fzco_logo.jpeg';
@@ -6,10 +7,42 @@ import { ProjectInfo } from '../model';
 
 export const cards: ProjectInfo[] = [
   {
+    id: 8,
+    title: 'Healthcare – Pharmaceutical Pricing & Rebate Management',
+    description:
+      'A platform for pharmaceutical pricing and rebate management. Analysts use it to manage reference lists, configure pricing rules, and validate contract terms.',
+    technologies: [
+      'React',
+      'JavaScript',
+      'MUI',
+      'Vite',
+      'Vitest',
+      'Playwright',
+      'Python',
+      'Flask',
+      'PostgreSQL',
+      'SQLAlchemy',
+      'Redis',
+      'AWS (S3, SQS)',
+      'Docker',
+      'pytest',
+    ],
+    companyLogo: AcademySmartLogo,
+    responsibilities: [
+      'Redesigned pricing and rebate interfaces and added validation rules to prevent invalid contract configurations.',
+      'Extended Flask REST API endpoints for additional application functionality.',
+      'Addressed priority security issues and upgraded frontend tooling, including MUI, Vite, and Vitest.',
+    ],
+    achievements: [
+      'Automated bulk reference list management to support up to 50 lists per upload, with projected savings of 3–4 hours per week for analysts.',
+      'Co-led three production hotfix releases across multiple repositories.',
+    ],
+  },
+  {
     id: 1,
     title: 'Valorian – Multi-tenant industrial services platform',
     description:
-      'Multi-tenant platform for industrial service companies that combines deep industry expertise with advanced technology. Delivers real-time safety monitoring, automated reporting, and AI-powered task management to optimize safety, turnaround management, and environmental compliance.',
+      'Multi-tenant platform for industrial service companies that combines a safety map, automated reporting, and AI-powered task management to support safety, turnaround management, and environmental compliance.',
     technologies: [
       'React.js',
       'TypeScript',
@@ -36,7 +69,7 @@ export const cards: ProjectInfo[] = [
       'Collaborated with PMs and developers to deliver production-ready features',
     ],
     achievements: [
-      'Delivered a real-time safety map that visualizes key operational metrics for industrial service companies, improving incident visibility and on-site decision-making',
+      'Delivered a safety map that visualizes key operational metrics for industrial service companies, improving incident visibility and on-site decision-making',
       'Engineered a scalable PDF generation pipeline for large survey datasets, automating creation of complex, branded reports and reducing manual reporting effort',
       'Created an internal chat assistant for PMs and developers that turns short task prompts into detailed task descriptions enriched with relevant internal file and documentation references, improving backlog quality and specification speed',
       'Built an automation that scans Dependabot alerts for the company repos and auto-creates security-related tickets, saving about 5 hours per week previously spent on manual ticket creation',
